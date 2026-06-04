@@ -1,0 +1,17 @@
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+
+.venv/
+venv/
+env/
+
+data/store1/*.mp4
+data/store2/*.mp4
+data/videos/
+
+.vscode/
+.idea/
+
+*.log
